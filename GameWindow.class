@@ -1,0 +1,19 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+import java.awt.Component;
+import javax.swing.JFrame;
+
+public class GameWindow {
+   public GameWindow() {
+   }
+
+   public static void main(String[] var0) {
+      JFrame var1 = new JFrame("2-Player Tank Showdown");
+      GamePanel var2 = new GamePanel();
+      var1.setDefaultCloseOperation(3);
+      var1.setSize(800, 600);
+      var1.setResizable(false);
+      var1.add(var2);
+      var1.setLocationRelativeTo((Component)null);
+      var1.setVisible(true);
+   }
+}
